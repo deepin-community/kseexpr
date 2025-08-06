@@ -1,0 +1,12 @@
+*~
+*#
+.DS_Store
+/build
+/Linux-*
+/Darwin-*
+CMakeLists.txt.user
+.vs
+.vscode
+packaging/seexpr-*
+packaging/kseexpr-*
+po
