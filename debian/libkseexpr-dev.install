@@ -1,0 +1,6 @@
+usr/include/KSeExpr/
+usr/include/KSeExprUI/
+usr/lib/*/cmake/KSeExpr/
+usr/lib/*/libKSeExpr.so
+usr/lib/*/libKSeExprUI.so
+usr/lib/*/pkgconfig/kseexpr.pc

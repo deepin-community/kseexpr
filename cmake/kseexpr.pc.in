@@ -1,0 +1,15 @@
+# SPDX-FileCopyrightText: 2011-2019 Disney Enterprises, Inc.
+# SPDX-License-Identifier: LicenseRef-Apache-2.0
+# SPDX-FileCopyrightText: 2020 L. E. Segovia <amy@amyspark.me>
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+# pkg-config file for KSeExpr
+prefix=@CMAKE_INSTALL_PREFIX@
+libdir=${prefix}/@CMAKE_INSTALL_LIBDIR@
+includedir=${prefix}/include
+
+Name: KSeExpr
+Description: KSeExpr - An embeddable expression evaluation engine
+Version: @KSeExpr_VERSION@
+Cflags: -I${includedir}
+Libs: -L${libdir}
